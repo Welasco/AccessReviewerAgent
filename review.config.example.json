@@ -1,0 +1,23 @@
+{
+  "portal": {
+    "pendingUrl": "https://coreidentity.microsoft.com/",
+    "pendingMarker": "[role=tab][name=\"Pending Approvals\"][aria-selected=true] .ms-Pivot-count",
+    "rows": "[data-pending-row]",
+    "empty": "text=\"No pending approvals\"",
+    "total": "[role=tab][name=\"Pending Approvals\"] .ms-Pivot-count",
+    "next": "[data-pending-next]",
+    "nextName": "Next page",
+    "fields": {
+      "id": { "selector": "[data-request-id]", "attribute": "data-request-id" },
+      "url": { "selector": "a[data-request-link]", "attribute": "href" },
+      "upn": "[data-requester-upn]",
+      "group": "[data-resource-name]",
+      "justification": "[data-business-justification]",
+      "attestation": "[data-kusto-attestation]"
+    },
+    "attestationValue": "Acknowledged"
+  },
+  "email": true,
+  "fteTypes": ["employee", "fte", "full time employee"],
+  "orgLinkTemplate": "https://outlook.office.com/host/1f8c20f5-d70f-4f8e-93e1-31d8fce0c8c9/096f3341-6ebc-45ac-b97f-e28aecd40b66/{id}"
+}
